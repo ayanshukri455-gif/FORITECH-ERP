@@ -218,13 +218,13 @@ ERPNext разполага с функционалности за управле
 5. Стартирайте контейнерите:
 
    ```bash
-   docker compose up -d
+   docker compose -f pwd.yml up -d
    ```
 
 6. Проверете състоянието им:
 
    ```bash
-   docker compose ps
+   docker compose -f pwd.yml ps
    ```
 
 7. Отворете ERPNext в браузър: http://localhost:8080
@@ -234,13 +234,13 @@ ERPNext разполага с функционалности за управле
 За временно спиране:
 
 ```bash
-docker compose stop
+docker compose -f pwd.yml stop
 ```
 
 За повторно стартиране:
 
 ```bash
-docker compose up -d
+docker compose -f pwd.yml up -d
 ```
 
 Файлът `.env` съдържа локални настройки и не трябва да се качва в GitHub. Не качвайте пароли, API ключове или други поверителни данни.
